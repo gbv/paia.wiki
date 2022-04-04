@@ -1,5 +1,5 @@
 ## PAIA clients
-* [bash client] - commad line client
+* [[bash client]] - commad line client
 * [App::PAIA](https://metacpan.org/release/App-PAIA) - command line client (deprecated)
 * https://github.com/gbv/ng-paia - Sketch of AngularJS client
 * [VuFind PAIA driver](https://github.com/vufind-org/vufind/blob/master/module/VuFind/src/VuFind/ILS/Driver/PAIA.php)
